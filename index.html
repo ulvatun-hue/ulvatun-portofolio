@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ulvatun Nikmah — Digital Portfolio</title>
+  <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3.5">
+      <a href="#" class="font-serif text-lg font-bold text-slate-900">Ulvatun Nikmah</a>
+      <nav class="flex gap-5 text-sm font-medium text-slate-600">
+        <a href="#projects" class="hover:text-blue-600">Proyek</a>
+        <a href="#certificates" class="hover:text-blue-600">Sertifikat</a>
+        <a href="#contact" class="hover:text-blue-600">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Profil Singkat -->
+  <section class="mx-auto max-w-5xl px-4 py-16 md:py-20">
+    <span class="inline-block rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-700">
+      Education Innovator · EdTech Builder
+    </span>
+    <h1 class="mt-4 font-serif text-4xl font-bold tracking-tight text-slate-900 md:text-5xl">
+      Membangun Solusi Belajar Inklusif &amp; Aksesibel untuk Semua Siswa.
+    </h1>
+    <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-600">
+      Halo! Saya <strong>Ulvatun Nikmah</strong>. Saya berfokus pada pengembangan inovasi pembelajaran adaptif berbasis teknologi ringan (<em>offline-first</em>) untuk menjembatani kesenjangan literasi dan numerasi siswa sekolah menengah.
+    </p>
+    <div class="mt-7 flex flex-wrap gap-3">
+      <a href="#projects" class="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-blue-700">
+        Lihat Proyek Utama
+      </a>
+      <a href="#certificates" class="rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100">
+        Galeri Sertifikat
+      </a>
+    </div>
+  </section>
+  <!-- Bagian Proyek -->
+  <section id="projects" class="border-t border-slate-200 bg-white py-16">
+    <div class="mx-auto max-w-5xl px-4">
+      <h2 class="font-serif text-2xl font-bold text-slate-900 md:text-3xl">Proyek &amp; Inovasi Pilihan</h2>
+      <p class="mt-1 text-sm text-slate-500">Karya dan purwarupa aplikasi yang telah dikembangkan dan dipublikasikan.</p>
+
+      <div class="mt-8 grid gap-6 md:grid-cols-2">
+        <!-- Kartu Proyek 1: ARL -->
+        <article class="flex flex-col justify-between rounded-xl border border-slate-200 bg-slate-50/60 p-6 transition hover:shadow-md">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded bg-emerald-100 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">Live · Offline PWA</span>
+              <span class="text-xs text-slate-400">2026</span>
+            </div>
+            <h3 class="mt-3 text-xl font-bold text-slate-900">Adaptive Recovery Learning (ARL)</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Platform web pembelajaran adaptif <em>offline-first</em> dan multibahasa (EN, ID, AR, ZH) untuk mendiagnosis celah konsep matematika kelas 8 dan memulihkannya lewat simulasi visual interaktif.
+            </p>
+          </div>
+          <div class="mt-5 flex items-center gap-3 pt-3 border-t border-slate-200">
+            <a href="https://vercel.app" target="_blank" class="rounded-md bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-700">
+              Buka Aplikasi Live ↗
+            </a>
+            <a href="https://github.com" target="_blank" class="text-xs font-semibold text-slate-600 hover:text-slate-900">
+              Kode GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Kartu Proyek 2 (Template Proyek Berikutnya) -->
+        <article class="flex flex-col justify-between rounded-xl border border-dashed border-slate-300 bg-white p-6">
+          <div>
+            <span class="rounded bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-600">Segera Hadir / Riset</span>
+            <h3 class="mt-3 text-xl font-bold text-slate-900">Modul Visualisasi Matematika Kelas 8</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Pengembangan lanjutan simulasi geometri dan aljabar interaktif untuk uji coba lapangan di sekolah mitra.
+            </p>
+          </div>
+          <p class="mt-5 text-xs text-slate-400">Kamu bisa duplikat kartu proyek ini kapan saja di index.html</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- Bagian Sertifikat -->
+  <section id="certificates" class="border-t border-slate-200 py-16">
+    <div class="mx-auto max-w-5xl px-4">
+      <h2 class="font-serif text-2xl font-bold text-slate-900 md:text-3xl">Sertifikat &amp; Pencapaian</h2>
+      <p class="mt-1 text-sm text-slate-500">Klik pada kartu sertifikat untuk melihat pratinjau ukuran penuh.</p>
+
+      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- KARTU SERTIFIKAT 1 (Contoh cara memasukkan gambar sertifikat) -->
+        <div onclick="openModal('sertifikat-1.jpg', 'Nama Sertifikat Pertama — Penyelenggara')" class="group cursor-pointer overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition hover:shadow-md">
+          <div class="flex h-44 items-center justify-center bg-slate-100 overflow-hidden">
+            <img src="sertifikat-1.jpg" alt="Sertifikat 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" class="h-full w-full object-cover transition group-hover:scale-105" />
+            <span class="hidden px-4 text-center text-xs text-slate-400">Upload file <strong>sertifikat-1.jpg</strong> ke GitHub untuk menampilkan gambar di sini</span>
+          </div>
+          <div class="p-4">
+            <p class="text-xs font-semibold text-blue-600">2026 · Pelatihan / Kompetisi</p>
+            <h3 class="mt-1 font-bold text-slate-900">Judul Sertifikat Pertama Anda</h3>
+            <p class="mt-1 text-xs text-slate-500">Lembaga Penerbit Sertifikat</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bagian Kontak -->
+  <footer id="contact" class="border-t border-slate-200 bg-white py-12">
+    <div class="mx-auto flex max-w-5xl flex-col items-start justify-between gap-4 px-4 sm:flex-row sm:items-center">
+      <div>
+        <h2 class="font-serif text-xl font-bold text-slate-900">Mari Terhubung &amp; Berkolaborasi</h2>
+        <p class="mt-1 text-sm text-slate-600">Terbuka untuk kolaborasi riset pendidikan, uji coba sekolah, dan dukungan hibah.</p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a href="mailto:emailanda@gmail.com" class="rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800">Kirim Email</a>
+        <a href="https://github.com" target="_blank" class="rounded-lg border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Pop-up Perbesar Sertifikat -->
+  <div id="certModal" onclick="this.classList.add('hidden')" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-black/75 p-4">
+    <div class="max-w-3xl rounded-xl bg-white p-3 text-center" onclick="event.stopPropagation()">
+      <img id="modalImg" src="" alt="Preview" class="max-h-[75vh] w-auto rounded-lg mx-auto" />
+      <p id="modalCaption" class="mt-2 text-sm font-semibold text-slate-800"></p>
+      <button onclick="document.getElementById('certModal').classList.add('hidden')" class="mt-3 rounded-md bg-slate-800 px-4 py-1.5 text-xs text-white">Tutup</button>
+    </div>
+  </div>
+
+  <script>
+    function openModal(src, title) {
+      document.getElementById('modalImg').src = src;
+      document.getElementById('modalCaption').textContent = title;
+      document.getElementById('certModal').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
