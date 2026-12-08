@@ -1,131 +1,204 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id" class="dark scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ulvatun Nikmah — Digital Portfolio</title>
+  <title>Ulvatun Nikmah — EdTech Innovator &amp; Portfolio</title>
   <script src="https://tailwindcss.com"></script>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #070B14; color: #F1F5F9; }
+    .glass-card { background: rgba(15, 23, 42, 0.65); backdrop-filter: blur(14px); border: 1px solid rgba(148, 163, 184, 0.14); }
+    .glow-orb { background: radial-gradient(circle, rgba(56, 189, 248, 0.16) 0%, rgba(16, 185, 129, 0.06) 45%, transparent 70%); }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
+<body class="relative overflow-x-hidden selection:bg-sky-500 selection:text-white">
 
-  <!-- Navbar -->
-  <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
-    <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3.5">
-      <a href="#" class="font-serif text-lg font-bold text-slate-900">Ulvatun Nikmah</a>
-      <nav class="flex gap-5 text-sm font-medium text-slate-600">
-        <a href="#projects" class="hover:text-blue-600">Proyek</a>
-        <a href="#certificates" class="hover:text-blue-600">Sertifikat</a>
-        <a href="#contact" class="hover:text-blue-600">Kontak</a>
+  <!-- Efek Cahaya Latar Belakang -->
+  <div class="glow-orb pointer-events-none fixed -top-40 left-1/2 h-[540px] w-[820px] -translate-x-1/2 rounded-full blur-3xl"></div>
+
+  <!-- Navbar Melayang -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-[#070B14]/80 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-sky-400 to-emerald-400 text-sm font-extrabold text-slate-950">UN</span>
+        <span class="text-sm font-bold tracking-wide text-white">Ulvatun Nikmah</span>
+      </a>
+      <nav class="flex items-center gap-6 text-xs font-medium text-slate-400 sm:text-sm">
+        <a href="#projects" class="transition hover:text-sky-400">Proyek</a>
+        <a href="#certificates" class="transition hover:text-sky-400">Sertifikat</a>
+        <a href="#contact" class="rounded-full border border-slate-700 bg-slate-900/80 px-4 py-1.5 text-slate-200 transition hover:border-sky-500 hover:text-white">Kontak</a>
       </nav>
     </div>
   </header>
 
-  <!-- Hero / Profil Singkat -->
-  <section class="mx-auto max-w-5xl px-4 py-16 md:py-20">
-    <span class="inline-block rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-700">
-      Education Innovator · EdTech Builder
-    </span>
-    <h1 class="mt-4 font-serif text-4xl font-bold tracking-tight text-slate-900 md:text-5xl">
-      Membangun Solusi Belajar Inklusif &amp; Aksesibel untuk Semua Siswa.
+  <!-- Hero Section -->
+  <section class="relative mx-auto max-w-5xl px-5 pb-20 pt-16 md:pt-24">
+    <div class="inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-3.5 py-1.5 text-xs font-semibold text-sky-300">
+      <span class="h-2 w-2 animate-pulse rounded-full bg-emerald-400"></span>
+      Education Innovator · Offline-First EdTech Builder
+    </div>
+
+    <h1 class="mt-6 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl md:text-6xl">
+      Merancang Teknologi Belajar <span class="bg-gradient-to-r from-sky-400 via-cyan-300 to-emerald-400 bg-clip-text text-transparent">Adaptif &amp; Inklusif</span> Tanpa Batas Sinyal.
     </h1>
-    <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-600">
-      Halo! Saya <strong>Ulvatun Nikmah</strong>. Saya berfokus pada pengembangan inovasi pembelajaran adaptif berbasis teknologi ringan (<em>offline-first</em>) untuk menjembatani kesenjangan literasi dan numerasi siswa sekolah menengah.
+
+    <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-400 sm:text-lg">
+      Halo, saya <strong class="font-semibold text-slate-100">Ulvatun Nikmah</strong>. Saya membangun solusi pendidikan berbasis web ringan yang membantu siswa memulihkan celah konsep dasar secara visual, interaktif, dan 100% dapat diakses tanpa kuota internet.
     </p>
-    <div class="mt-7 flex flex-wrap gap-3">
-      <a href="#projects" class="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-blue-700">
-        Lihat Proyek Utama
+
+    <div class="mt-8 flex flex-wrap items-center gap-4">
+      <a href="#projects" class="rounded-xl bg-gradient-to-r from-sky-500 to-emerald-500 px-6 py-3 text-sm font-bold text-slate-950 shadow-lg shadow-sky-500/20 transition hover:brightness-110">
+        Eksplorasi Karya Utama
       </a>
-      <a href="#certificates" class="rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100">
-        Galeri Sertifikat
+      <a href="#certificates" class="glass-card rounded-xl px-6 py-3 text-sm font-semibold text-slate-200 transition hover:border-slate-600 hover:text-white">
+        Lihat Sertifikat &amp; Rekognisi
       </a>
     </div>
   </section>
-  <!-- Bagian Proyek -->
-  <section id="projects" class="border-t border-slate-200 bg-white py-16">
-    <div class="mx-auto max-w-5xl px-4">
-      <h2 class="font-serif text-2xl font-bold text-slate-900 md:text-3xl">Proyek &amp; Inovasi Pilihan</h2>
-      <p class="mt-1 text-sm text-slate-500">Karya dan purwarupa aplikasi yang telah dikembangkan dan dipublikasikan.</p>
-
-      <div class="mt-8 grid gap-6 md:grid-cols-2">
-        <!-- Kartu Proyek 1: ARL -->
-        <article class="flex flex-col justify-between rounded-xl border border-slate-200 bg-slate-50/60 p-6 transition hover:shadow-md">
-          <div>
-            <div class="flex items-center justify-between gap-2">
-              <span class="rounded bg-emerald-100 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">Live · Offline PWA</span>
-              <span class="text-xs text-slate-400">2026</span>
-            </div>
-            <h3 class="mt-3 text-xl font-bold text-slate-900">Adaptive Recovery Learning (ARL)</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-600">
-              Platform web pembelajaran adaptif <em>offline-first</em> dan multibahasa (EN, ID, AR, ZH) untuk mendiagnosis celah konsep matematika kelas 8 dan memulihkannya lewat simulasi visual interaktif.
-            </p>
-          </div>
-          <div class="mt-5 flex items-center gap-3 pt-3 border-t border-slate-200">
-            <a href="https://vercel.app" target="_blank" class="rounded-md bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-700">
-              Buka Aplikasi Live ↗
-            </a>
-            <a href="https://github.com" target="_blank" class="text-xs font-semibold text-slate-600 hover:text-slate-900">
-              Kode GitHub
-            </a>
-          </div>
-        </article>
-
-        <!-- Kartu Proyek 2 (Template Proyek Berikutnya) -->
-        <article class="flex flex-col justify-between rounded-xl border border-dashed border-slate-300 bg-white p-6">
-          <div>
-            <span class="rounded bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-600">Segera Hadir / Riset</span>
-            <h3 class="mt-3 text-xl font-bold text-slate-900">Modul Visualisasi Matematika Kelas 8</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-600">
-              Pengembangan lanjutan simulasi geometri dan aljabar interaktif untuk uji coba lapangan di sekolah mitra.
-            </p>
-          </div>
-          <p class="mt-5 text-xs text-slate-400">Kamu bisa duplikat kartu proyek ini kapan saja di index.html</p>
-        </article>
+  <!-- Bagian Proyek Utama (Bento Dark Cards) -->
+  <section id="projects" class="mx-auto max-w-5xl px-5 py-16">
+    <div class="mb-10 flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-widest text-sky-400">Selected Works</p>
+        <h2 class="mt-1 text-2xl font-bold text-white sm:text-3xl">Inovasi &amp; Proyek Digital</h2>
       </div>
+      <p class="text-xs text-slate-400 sm:text-sm">Purwarupa aktif yang siap diuji coba langsung.</p>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-12">
+      <!-- Kartu Utama ARL (Lebar 7 Kolom) -->
+      <article class="glass-card group relative flex flex-col justify-between overflow-hidden rounded-2xl p-7 transition duration-300 hover:border-sky-500/50 md:col-span-7">
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-xs font-semibold text-emerald-300">
+              ● Live Web App · Offline PWA
+            </span>
+            <span class="text-xs font-medium text-slate-500">2026</span>
+          </div>
+          <h3 class="mt-4 text-2xl font-bold text-white group-hover:text-sky-300 transition">
+            Adaptive Recovery Learning (ARL)
+          </h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-400">
+            Platform pembelajaran adaptif untuk Matematika Kelas 8 yang mendeteksi akar celah pemahaman siswa (<em>Basic Algebra, Factoring, Quadratic Equations</em>) dan memulihkannya lewat simulasi visual interaktif, 100% <em>offline</em>, serta tersedia dalam 4 bahasa (EN, ID, AR, ZH).
+          </p>
+          <div class="mt-4 flex flex-wrap gap-2 text-[11px] font-medium text-slate-300">
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">React &amp; TanStack</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Offline Service Worker</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">4 Languages + RTL</span>
+          </div>
+        </div>
+
+        <div class="mt-7 flex flex-wrap items-center gap-4 border-t border-slate-800 pt-5">
+          <a href="https://vercel.app" target="_blank" class="rounded-lg bg-sky-500 px-4 py-2 text-xs font-bold text-slate-950 transition hover:bg-sky-400">
+            Buka Aplikasi Live ↗
+          </a>
+          <a href="https://github.com" target="_blank" class="text-xs font-semibold text-slate-400 transition hover:text-white">
+            Lihat Repositori GitHub →
+          </a>
+        </div>
+      </article>
+
+      <!-- Kartu Fokus & Dampak (Lebar 5 Kolom) -->
+      <article class="glass-card flex flex-col justify-between rounded-2xl p-7 md:col-span-5">
+        <div>
+          <span class="inline-block rounded-md border border-purple-500/30 bg-purple-500/10 px-2.5 py-1 text-xs font-semibold text-purple-300">
+            Focus &amp; Methodology
+          </span>
+          <h3 class="mt-4 text-xl font-bold text-white">Pendekatan Desain Pembelajaran</h3>
+          <ul class="mt-4 space-y-3 text-sm text-slate-400">
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1 text-sky-400">✦</span>
+              <span><strong class="text-slate-200">Zero-Data Barrier:</strong> Dirancang agar berjalan mulus di perangkat spesifikasi rendah tanpa kuota.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1 text-emerald-400">✦</span>
+              <span><strong class="text-slate-200">Visual Scaffolding:</strong> Mengubah rumus abstrak menjadi cerita visual &amp; simulasi interaktif.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1 text-amber-400">✦</span>
+              <span><strong class="text-slate-200">Teacher-in-the-Loop:</strong> Guru memegang kendali penuh atas validasi jalur belajar siswa.</span>
+            </li>
+          </ul>
+        </div>
+        <div class="mt-6 rounded-xl border border-slate-800 bg-slate-900/60 p-3.5 text-xs text-slate-400">
+          Status: <strong class="text-emerald-400">Siap Uji Coba Lapangan &amp; Kemitraan Sekolah</strong>
+        </div>
+      </article>
     </div>
   </section>
-  <!-- Bagian Sertifikat -->
-  <section id="certificates" class="border-t border-slate-200 py-16">
-    <div class="mx-auto max-w-5xl px-4">
-      <h2 class="font-serif text-2xl font-bold text-slate-900 md:text-3xl">Sertifikat &amp; Pencapaian</h2>
-      <p class="mt-1 text-sm text-slate-500">Klik pada kartu sertifikat untuk melihat pratinjau ukuran penuh.</p>
+  <!-- Bagian Galeri Sertifikat -->
+  <section id="certificates" class="mx-auto max-w-5xl px-5 py-16">
+    <div class="mb-10">
+      <p class="text-xs font-bold uppercase tracking-widest text-emerald-400">Credentials &amp; Milestones</p>
+      <h2 class="mt-1 text-2xl font-bold text-white sm:text-3xl">Sertifikat &amp; Pencapaian</h2>
+      <p class="mt-1 text-xs text-slate-400 sm:text-sm">Klik pada kartu untuk memperbesar pratinjau sertifikat.</p>
+    </div>
 
-      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <!-- KARTU SERTIFIKAT 1 (Contoh cara memasukkan gambar sertifikat) -->
-        <div onclick="openModal('sertifikat-1.jpg', 'Nama Sertifikat Pertama — Penyelenggara')" class="group cursor-pointer overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition hover:shadow-md">
-          <div class="flex h-44 items-center justify-center bg-slate-100 overflow-hidden">
-            <img src="sertifikat-1.jpg" alt="Sertifikat 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" class="h-full w-full object-cover transition group-hover:scale-105" />
-            <span class="hidden px-4 text-center text-xs text-slate-400">Upload file <strong>sertifikat-1.jpg</strong> ke GitHub untuk menampilkan gambar di sini</span>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- KARTU SERTIFIKAT 1 -->
+      <div onclick="openModal('sertifikat-1.jpg', 'Nama Sertifikat Pertama — Penyelenggara')" class="glass-card group cursor-pointer overflow-hidden rounded-2xl transition duration-300 hover:-translate-y-1 hover:border-sky-500/50">
+        <div class="relative flex h-44 items-center justify-center overflow-hidden bg-slate-900/90">
+          <img src="sertifikat-1.jpg" alt="Sertifikat 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+          <div class="hidden flex-col items-center px-5 text-center">
+            <span class="text-2xl text-slate-600">🏅</span>
+            <span class="mt-2 text-xs text-slate-400">Upload file <strong class="text-sky-400">sertifikat-1.jpg</strong> ke GitHub untuk menampilkan gambar</span>
           </div>
-          <div class="p-4">
-            <p class="text-xs font-semibold text-blue-600">2026 · Pelatihan / Kompetisi</p>
-            <h3 class="mt-1 font-bold text-slate-900">Judul Sertifikat Pertama Anda</h3>
-            <p class="mt-1 text-xs text-slate-500">Lembaga Penerbit Sertifikat</p>
+        </div>
+        <div class="p-5">
+          <span class="text-xs font-semibold text-sky-400">2026 · Sertifikasi / Kompetisi</span>
+          <h3 class="mt-1.5 text-base font-bold text-white">Judul Sertifikat Pertama Anda</h3>
+          <p class="mt-1 text-xs text-slate-400">Institusi / Lembaga Penyelenggara</p>
+        </div>
+      </div>
+
+      <!-- KARTU SERTIFIKAT 2 (Siap diisi) -->
+      <div onclick="openModal('sertifikat-2.jpg', 'Nama Sertifikat Kedua — Penyelenggara')" class="glass-card group cursor-pointer overflow-hidden rounded-2xl transition duration-300 hover:-translate-y-1 hover:border-sky-500/50">
+        <div class="relative flex h-44 items-center justify-center overflow-hidden bg-slate-900/90">
+          <img src="sertifikat-2.jpg" alt="Sertifikat 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+          <div class="hidden flex-col items-center px-5 text-center">
+            <span class="text-2xl text-slate-600">📜</span>
+            <span class="mt-2 text-xs text-slate-400">Upload file <strong class="text-sky-400">sertifikat-2.jpg</strong> ke GitHub untuk menampilkan gambar</span>
           </div>
+        </div>
+        <div class="p-5">
+          <span class="text-xs font-semibold text-emerald-400">2026 · Pelatihan / Seminar</span>
+          <h3 class="mt-1.5 text-base font-bold text-white">Judul Sertifikat Kedua Anda</h3>
+          <p class="mt-1 text-xs text-slate-400">Institusi / Lembaga Penyelenggara</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Bagian Kontak -->
-  <footer id="contact" class="border-t border-slate-200 bg-white py-12">
-    <div class="mx-auto flex max-w-5xl flex-col items-start justify-between gap-4 px-4 sm:flex-row sm:items-center">
+  <!-- Bagian Kontak & Footer -->
+  <footer id="contact" class="border-t border-slate-800/80 bg-[#050811] py-14">
+    <div class="mx-auto flex max-w-5xl flex-col items-start justify-between gap-6 px-5 sm:flex-row sm:items-center">
       <div>
-        <h2 class="font-serif text-xl font-bold text-slate-900">Mari Terhubung &amp; Berkolaborasi</h2>
-        <p class="mt-1 text-sm text-slate-600">Terbuka untuk kolaborasi riset pendidikan, uji coba sekolah, dan dukungan hibah.</p>
+        <h2 class="text-xl font-bold text-white">Mari Terhubung &amp; Berkolaborasi</h2>
+        <p class="mt-1 text-sm text-slate-400">Terbuka untuk diskusi inovasi pendidikan, uji coba sekolah, dan program hibah.</p>
       </div>
       <div class="flex flex-wrap gap-3">
-        <a href="mailto:emailanda@gmail.com" class="rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800">Kirim Email</a>
-        <a href="https://github.com" target="_blank" class="rounded-lg border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100">GitHub</a>
+        <a href="mailto:ulvatun@example.com" class="rounded-xl bg-white px-5 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-slate-200">
+          Kirim Email
+        </a>
+        <a href="https://github.com" target="_blank" class="glass-card rounded-xl px-5 py-2.5 text-xs font-semibold text-slate-200 transition hover:border-slate-500 hover:text-white">
+          GitHub Profile
+        </a>
       </div>
     </div>
+    <p class="mx-auto mt-10 max-w-5xl px-5 text-xs text-slate-600">© 2026 Ulvatun Nikmah. Built with passion for accessible education.</p>
   </footer>
 
   <!-- Modal Pop-up Perbesar Sertifikat -->
-  <div id="certModal" onclick="this.classList.add('hidden')" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-black/75 p-4">
-    <div class="max-w-3xl rounded-xl bg-white p-3 text-center" onclick="event.stopPropagation()">
-      <img id="modalImg" src="" alt="Preview" class="max-h-[75vh] w-auto rounded-lg mx-auto" />
-      <p id="modalCaption" class="mt-2 text-sm font-semibold text-slate-800"></p>
-      <button onclick="document.getElementById('certModal').classList.add('hidden')" class="mt-3 rounded-md bg-slate-800 px-4 py-1.5 text-xs text-white">Tutup</button>
+  <div id="certModal" onclick="this.classList.add('hidden')" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm">
+    <div class="glass-card max-w-3xl rounded-2xl p-4 text-center" onclick="event.stopPropagation()">
+      <img id="modalImg" src="" alt="Preview Sertifikat" class="mx-auto max-h-[75vh] w-auto rounded-xl" />
+      <p id="modalCaption" class="mt-3 text-sm font-semibold text-white"></p>
+      <button onclick="document.getElementById('certModal').classList.add('hidden')" class="mt-3 rounded-lg bg-slate-800 px-5 py-2 text-xs font-semibold text-slate-200 hover:bg-slate-700">
+        Tutup Pratinjau
+      </button>
     </div>
   </div>
 
